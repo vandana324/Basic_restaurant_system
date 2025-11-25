@@ -14,7 +14,7 @@ import AdminOrders from "./pages/AdminOrders.jsx";
 const ProtectedRoute = ({ children, roles }) => {
   const { token, role } = useAuth();
 
-  if (!token) return <Navigate to="/menu" />;
+  if (!token) return <Navigate to="/login" />;
   if (roles && !roles.includes(role)) return <Navigate to="/" />;
   return children;
 };
@@ -24,7 +24,7 @@ function App() {
     <div>
       <Navbar />
       <Routes>
-        <Route path="/" element={<Navigate to="/menu" />} />
+        <Route path="/" element={<Navigate to="/login" />} />
         <Route path="/login" element={<Login />} />
         <Route path="/register" element={<Register />} />
 
