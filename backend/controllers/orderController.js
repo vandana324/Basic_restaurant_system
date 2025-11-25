@@ -4,7 +4,7 @@ import Order from "../models/Order.js";
 export const placeOrder = async (req, res) => {
   try {
     const order = new Order({
-      customer: req.user.id,   // from auth middleware
+      customer: req.user.id,   
       items: req.body.items,
       totalAmount: req.body.totalAmount,
     });
