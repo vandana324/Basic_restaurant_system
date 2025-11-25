@@ -11,7 +11,7 @@ const AdminMenu = () => {
   });
   const [editId, setEditId] = useState(null);
 
-  // LOAD MENU SAFE
+  
   const load = async () => {
     try {
       const res = await api.get("/menu");

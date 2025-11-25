@@ -1,4 +1,4 @@
-// src/pages/Checkout.jsx
+
 import { useState } from "react";
 import { useCart } from "../context/CartContext";
 import api from "../api";

@@ -1,4 +1,4 @@
-// src/pages/AdminOrders.jsx
+
 import { useEffect, useState } from "react";
 import api from "../api";
 

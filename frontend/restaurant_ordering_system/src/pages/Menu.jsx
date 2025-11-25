@@ -1,4 +1,4 @@
-// src/pages/Menu.jsx
+
 import { useEffect, useState } from "react";
 import api from "../api";
 import { useCart } from "../context/CartContext";
